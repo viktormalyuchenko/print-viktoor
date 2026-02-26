@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+Host: https://print.viktoor.ru
+Sitemap: https://print.viktoor.ru/sitemap.xml
